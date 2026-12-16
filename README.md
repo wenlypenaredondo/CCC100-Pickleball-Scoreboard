@@ -11,4 +11,5 @@ Click + POINT under a team to add points, or RESET to clear the scores.
 
 
 ## Screenshot
-![Pickleball Scoreboard](screenshot.png)
+<img width="1080" height="1920" alt="SCREENSHOT" src="https://github.com/user-attachments/assets/b5ddc978-1041-4160-928e-4e20d132fb34" />
+
